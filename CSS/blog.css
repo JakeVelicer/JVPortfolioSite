@@ -110,7 +110,12 @@
 
     .BlogElementTextHolder h2
     {
-        font-size: 2.4rem;
+        font-size: 2.18rem;
+    }
+
+    .BlogElementTextHolder h3
+    {
+        font-size: 1.4rem;
     }
 
     .BlogDescription

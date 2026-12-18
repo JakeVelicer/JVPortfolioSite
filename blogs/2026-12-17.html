@@ -88,20 +88,24 @@
             <h3>Sniper Enemy Charge Up</h3>
             <p class="ProjectParagraphPrimary">I actually had already jerry rigged in a charge up state previously but now got to move that functionality over to a proper spot. The Sniper Enemy got the most attention this pass since it already had some telegraphing and also needs to be extremely clear when it is going to attack. This is because it can attack off screen and its attack is VERY strong. (Right now it is a one shot kill for both the player and allies)</p>
             <p class="ProjectParagraphPrimary">Since I actually implemented this Raycast attack originally, I also added more telegraphing to the targeting line using the line rendering in Unity. It changes from yellow to reddish purple as it charges, and then when it shoots, it shoots a thicker laser down the line to add affordance to why the player is getting damaged. We are thinking this attack is around 80% there. You will see that I added temporary sprite frames to the charge up state to indicate timing. We still have to decide what is going to be displayed through pixel art and what is going to be displayed through particle effects and such, so this pass is finished for now.</p>
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingSniperEnemyTest1.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingSniperEnemyTest2.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">            
+            <div class="ImageGridColumn">
+                <div class="ImageGridRowTwo">
+                    <div><img src="../Img/BlogPages/12-17-26/TelegraphingSniperEnemyTest1.gif" alt="Sniper test 1"></div>
+                    <div><img src="../Img/BlogPages/12-17-26/TelegraphingSniperEnemyTest2.gif" alt="Sniper test 2"></div>
+                </div>
+            </div>       
             <h3>Radial Enemy Charge Up</h3>
             <p class="ProjectParagraphPrimary">I went ahead and modified the sprite to make a temporary charging up animation to be used for the newly added charge up state. Here you can see the poison gas tank “filling up”. This will eventually be replaced by our artist Preston. There was a break in between volleys before that could be set on the attack stats, but now we can rely on the actual charge up state to show a specific animation for telegraphing.</p>
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingRadialEnemyTest1.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">
+            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingRadialEnemyTest1.gif" alt="Radial enemy test">
             <h3>Ranged Enemy Charge Up</h3>
             <p class="ProjectParagraphPrimary">Similar to the Sniper enemy, I had jerry rigged the charge up animation onto its attack animation, and just had things timed properly so that it would work. Now the drawing of the bow is split out to its charge up animation and state allowing more flexibility for designers to input whatever stats they want.</p>
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingRangedEnemyTest1.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">
+            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingRangedEnemyTest1.gif" alt="Ranged enemy test">
             <h3>Large Melee Enemy Charge Up</h3>
             <p class="ProjectParagraphPrimary">For this one the only extra thing I did was add additional temporary frames to make the charge up telegraphing clearer.</p>
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingLargeMeleeEnemyTest1.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">
+            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingLargeMeleeEnemyTest1.gif" alt="Large melee test">
             <h3>Machine Gun Enemy Charge Up</h3>
             <p class="ProjectParagraphPrimary">For this one the only extra thing I did was add additional temporary frames to make the charge up telegraphing clearer.</p>
-            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingMachineGunEnemyTest1.gif" alt="Example of Barricade Ability in its current state in project: Breakernam/Androidmada">
+            <img class="ProjectCenterImage" src="../Img/BlogPages/12-17-26/TelegraphingMachineGunEnemyTest1.gif" alt="Machine gun test">
             <p class="ProjectParagraphPrimary">And that's it for some updates on Telegraphing, I have worked on some bigger changes that I haven't talked about yet, and there are much bigger changes to come that I am looking forward to sharing. I will leave you with the vlog I made about our trip to the Midwest Developers Conference LAST year 2025. We skipped this year but are looking to be there in 2026 with a fully proper vertical slice of 4 finished levels.</p>
             <iframe class="ProjectPageYTEmbed" src="https://www.youtube-nocookie.com/embed/S3xnua6KXp0?si=AHFY02Mt91ByKTpY" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="BlogNavigationContainer">

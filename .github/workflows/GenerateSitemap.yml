@@ -19,6 +19,17 @@ jobs:
       uses: cicirello/generate-sitemap@v1
       with:
         base-url-path: https://jakevelicer.com/
+        drop-html-extension: true
+        exclude-paths: >
+          /projects-archive.html
+          /projects/potion-problems.html
+          /projects/dying-in-la.html
+          /projects/ragnarok.html
+          /projects/ursa-major.html
+          /projects/attica.html
+          /projects/how-star-wars-could-have-gone-part-3.html
+          /projects/farther-reach.html
+          /projects/breaking-blasters.html
 
     - name: Commit and push
       run: |

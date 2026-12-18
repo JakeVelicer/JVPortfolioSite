@@ -1,5 +1,37 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/projects-game-dev.html",
+      "destination": "/projects#game-dev",
+      "permanent": true
+    },
+    {
+      "source": "/projects-game-dev",
+      "destination": "/projects#game-dev",
+      "permanent": true
+    },
+    {
+      "source": "/projects-app-dev.html",
+      "destination": "/projects#app-dev",
+      "permanent": true
+    },
+    {
+      "source": "/projects-app-dev",
+      "destination": "/projects#app-dev",
+      "permanent": true
+    },
+    {
+      "source": "/projects-3D-modeling.html",
+      "destination": "/projects#3d-modeling",
+      "permanent": true
+    },
+    {
+      "source": "/projects-3D-modeling",
+      "destination": "/projects#3d-modeling",
+      "permanent": true
+    }
+  ]
 }

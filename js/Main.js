@@ -44,3 +44,15 @@ var checkExist = setInterval(function()
         console.log('Element not found yet...');
     }
 }, 100);
+
+window.si = window.si || function () {
+    (window.siq = window.siq || []).push(arguments);
+};
+
+const speedInsightsScript = document.createElement("script");
+speedInsightsScript.src = "/_vercel/speed-insights/script.js";
+speedInsightsScript.defer = true;
+speedInsightsScript.onerror = function () {
+    console.error("[Vercel Speed Insights] Failed to load the script.");
+};
+document.head.appendChild(speedInsightsScript);
